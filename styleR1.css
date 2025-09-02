@@ -1,0 +1,17 @@
+div{
+    height:100px;
+    width:100px;
+    background-color: aqua;
+    position:absolute;
+    top:100px;
+    left:100px;
+    transition:all 2s ease-in-out 0s;
+}
+div:hover{
+    background-color: brown;
+    font-size:50px;
+    color:white;
+}
+div:active{
+    background-color: crimson;
+}

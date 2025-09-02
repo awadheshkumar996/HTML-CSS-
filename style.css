@@ -1,0 +1,26 @@
+h1{ 
+    color:red;
+}
+p{ 
+    color:green;
+
+}
+button{
+    color:brown;
+    background-color:#5DE2E7;
+    height:100px;
+    width:100px;
+    border-color: green;
+}
+body{
+    background-color:rgb(255,255,200);
+}
+#heading1{
+    color:blue;
+}
+#heading2{
+    color:green;
+}
+.myclass{
+    color:blueviolet;
+}

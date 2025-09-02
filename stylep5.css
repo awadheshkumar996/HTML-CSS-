@@ -1,0 +1,9 @@
+div{
+    height:500px;
+    width:500px;
+    background-image: url(nature_image.jpg);
+    background-size:cover;
+    position: fixed;
+    right:0px;
+    top:50px;
+}
